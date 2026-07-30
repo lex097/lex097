@@ -1,6 +1,6 @@
 ## Hi, I'm Lex 👋
 
-I'm a Electrical and Computer Engineering & Computer Science student at Duke.
+I'm an Electrical and Computer Engineering & Computer Science student at Duke.
 
 <!--
 **lex097/lex097** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
